@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>むらかみ写真スタジオ｜西脇市のフォトスタジオ（HP改善案プロトタイプ）</title>
+<meta name="description" content="兵庫県西脇市の写真館・むらかみ写真スタジオ。お宮参り・七五三・成人式振袖レンタル・卒業袴・ウェディングまで。衣装・ヘアメイク・着付け・撮影をまとめてお任せいただけます。LINE・お電話でご予約ください。">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="sr-only" href="#main">本文へスキップ</a>
+
+<!-- ================= ヘッダー ================= -->
+<header class="header">
+  <div class="header__inner">
+    <a class="header__logo" href="index.html" aria-label="むらかみ写真スタジオ トップページ">
+      <img src="images/logo.png" alt="Photo Studio Murakami" width="170" height="35">
+      <small>西脇市の<br>フォトスタジオ</small>
+    </a>
+    <nav class="gnav" aria-label="グローバルナビゲーション">
+      <ul class="gnav__list">
+        <li class="gnav__item" data-drop>
+          <button class="gnav__link" type="button" aria-expanded="false" aria-controls="drop-menu">撮影メニュー ▾</button>
+          <ul class="gnav__drop" id="drop-menu">
+            <li><a href="#menu" data-jump="omiyamairi">お宮参り<small>Omiyamairi</small></a></li>
+            <li><a href="#menu">七五三<small>Shichigosan</small></a></li>
+            <li><a href="#menu">アニバーサリー<small>Anniversary</small></a></li>
+            <li><a href="#menu">卒業・入学<small>Graduation</small></a></li>
+            <li><a href="furisode.html">成人式・振袖レンタル<small>Coming of age</small></a></li>
+            <li><a href="#menu">ウェディング<small>Wedding</small></a></li>
+          </ul>
+        </li>
+        <li class="gnav__item"><a class="gnav__link" href="#gallery">ギャラリー</a></li>
+        <li class="gnav__item"><a class="gnav__link" href="#flow">ご予約の流れ</a></li>
+        <li class="gnav__item"><a class="gnav__link" href="#studio">スタジオ紹介</a></li>
+        <li class="gnav__item"><a class="gnav__link" href="#faq">よくある質問</a></li>
+        <li class="gnav__item"><a class="gnav__link" href="#access">アクセス</a></li>
+      </ul>
+    </nav>
+    <div class="header__cta">
+      <a class="header__tel" href="#" data-cta="tel" data-event="tel_click_header">
+        <strong><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0795-23-7388</strong>
+        <small>月〜土 9–18時／日祝 9–17時（水曜定休）</small>
+      </a>
+      <a class="btn btn--line header__line" href="#" data-cta="line" data-event="line_click_header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで予約
+      </a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- スマホ用ドロワーメニュー -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer__bg"></div>
+  <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="メニュー">
+    <button class="drawer__close" type="button" aria-label="メニューを閉じる"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <ul class="drawer__list">
+      <li><a href="#menu">撮影メニュー<small>Menu</small></a></li>
+    </ul>
+    <ul class="drawer__sub">
+      <li><a href="#menu">お宮参り</a></li>
+      <li><a href="#menu">七五三</a></li>
+      <li><a href="#menu">アニバーサリー</a></li>
+      <li><a href="#menu">卒業・入学</a></li>
+      <li><a href="furisode.html">成人式・振袖</a></li>
+      <li><a href="#menu">ウェディング</a></li>
+    </ul>
+    <ul class="drawer__list">
+      <li><a href="furisode.html">レンタル振袖展 12月・1月<small>Event</small></a></li>
+      <li><a href="#gallery">ギャラリー<small>Gallery</small></a></li>
+      <li><a href="#flow">ご予約の流れ<small>Flow</small></a></li>
+      <li><a href="#studio">スタジオ紹介<small>Studio</small></a></li>
+      <li><a href="#faq">よくある質問<small>Q&amp;A</small></a></li>
+      <li><a href="#access">アクセス<small>Access</small></a></li>
+    </ul>
+    <div class="drawer__cta">
+      <a class="btn btn--line btn--block" href="#" data-cta="line" data-event="line_click_drawer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで予約・相談</a>
+      <a class="btn btn--tel btn--block" href="#" data-cta="tel" data-event="tel_click_drawer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話する 0795-23-7388</a>
+    </div>
+    <p class="drawer__hours">月〜土 9:00–18:00／日・祝 9:00–17:00（水曜定休）</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= ファーストビュー ================= -->
+<section class="hero" aria-label="メインビジュアル">
+  <div class="hero__deco" aria-hidden="true"></div>
+  <div class="hero__grid">
+    <div class="hero__text">
+      <p class="hero__place reveal">兵庫県西脇市の写真館</p>
+      <h1 class="hero__title reveal" data-delay="1">子どもから大人まで、<br><em>笑顔いっぱい</em>の<br>一枚を。</h1>
+      <p class="hero__lead reveal" data-delay="2">お宮参り・七五三から、成人式・ウェディングまで。衣装選び、ヘアメイク、着付け、撮影まで、ぜんぶまとめて当店にお任せください。</p>
+      <ul class="hero__badges reveal" data-delay="2">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>師範免許の着付師が常駐</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>プロの美容師がヘアメイク</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>写真見本はLINEでお届け</li>
+      </ul>
+      <div class="hero__btns reveal" data-delay="3">
+        <a class="btn btn--line btn--lg" href="#" data-cta="line" data-event="line_click_fv">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>
+          <span class="btn__stack">LINEで空き状況を確認<span class="btn__sub">24時間受付・かんたん予約</span></span>
+        </a>
+        <a class="btn btn--tel btn--lg" href="#" data-cta="tel" data-event="tel_click_fv">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <span class="btn__stack">電話で予約・相談<span class="btn__sub">0795-23-7388</span></span>
+        </a>
+      </div>
+      <p class="hero__hours reveal" data-delay="3">営業時間：月〜土 9:00–18:00／日・祝 9:00–17:00（水曜定休）</p>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__slides">
+        <div class="hero__slide is-active"><img src="images/hero-furisode.jpg" alt="振袖姿で窓辺に立つ女性" style="object-position:72% 40%"></div>
+        <div class="hero__slide"><img src="images/hero-family.jpg" alt="赤ちゃんを囲むご両親" style="object-position:60% 50%"></div>
+        <div class="hero__slide"><img src="images/hero-kids.jpg" alt="寝転んで笑うきょうだい" style="object-position:50% 50%"></div>
+        <div class="hero__slide"><img src="images/hero-wedding.jpg" alt="白いスタジオでのウェディングフォト" style="object-position:55% 50%"></div>
+      </div>
+      <p class="hero__vertical" aria-hidden="true">晴れの日を、家族の宝物に</p>
+      <div class="hero__circle"><img src="images/baby-sit.jpg" alt="白いドレスで笑う赤ちゃん" style="object-position:70% 50%"></div>
+      <div class="hero__dots" role="group" aria-label="スライドの切り替え">
+        <button type="button" aria-label="スライド1 成人式" aria-current="true"></button>
+        <button type="button" aria-label="スライド2 お宮参り"></button>
+        <button type="button" aria-label="スライド3 キッズ"></button>
+        <button type="button" aria-label="スライド4 ウェディング"></button>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">SCROLL</div>
+</section>
+
+<!-- お知らせ帯 -->
+<div class="news-band">
+  <div class="container news-band__inner">
+    <span class="news-band__label">EVENT</span>
+    <a href="furisode.html">成人式 レンタル振袖展　12/26（土）〜29（火）・1/16（土）〜24（日）完全予約制 <span aria-hidden="true">→</span></a>
+  </div>
+</div>
+
+<!-- ================= 特集：振袖展 & キャンペーン ================= -->
+<section class="section" id="campaign" aria-labelledby="campaign-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Campaign</span>
+      <h2 class="heading__ja" id="campaign-title">イベント・キャンペーン</h2>
+    </div>
+
+    <article class="feature reveal">
+      <div class="feature__img"><img src="images/furi-umbrella.jpg" alt="赤い番傘を持つ振袖姿の女性" style="object-position:40% 30%"></div>
+      <div class="feature__body">
+        <span class="feature__tag">完全予約制</span>
+        <h3 class="feature__title">レンタル振袖展</h3>
+        <p style="margin:0;color:var(--ink-soft);font-size:14.5px">成人式の振袖選びは、地元のスタジオで。展示会以外の日もご予約で対応します。</p>
+        <div class="dates">
+          <div class="date"><small>12月展</small><strong>12.26<span>土</span>–29<span>火</span></strong></div>
+          <div class="date"><small>1月展</small><strong>1.16<span>土</span>–24<span>日</span></strong></div>
+        </div>
+        <p style="margin:0;font-size:13.5px;font-weight:700">支度まで全部セット　振袖レンタル トータルパック</p>
+        <p class="price"><span class="price__num">79,800</span><span class="price__unit">円〜</span> <span class="price__tax">（税別）</span></p>
+        <div class="coupon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" style="color:var(--enji)"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2z"/><path d="M9 6v12" stroke-dasharray="2 2"/></svg><span>ご来場で <strong>5,000円クーポン</strong> プレゼント</span></div>
+        <div class="feature__btns">
+          <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_furisode_feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで来場予約</a>
+          <a class="btn btn--ghost" href="furisode.html">振袖展の詳細を見る <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </article>
+
+    <div class="minis">
+      <a class="mini reveal" data-delay="1" href="#" data-dummy-link="七五三キャンペーン">
+        <img src="images/svc-shichigosan.jpg" alt="" style="object-position:45% 30%">
+        <span><small>〜12/13まで</small><b>七五三 秋本番キャンペーン</b><span>2026年10/1〜12/13 開催中</span></span>
+      </a>
+      <a class="mini reveal" data-delay="2" href="#" data-dummy-link="レンタル振袖フォトプラン">
+        <img src="images/hero-furisode.jpg" alt="" style="object-position:70% 30%">
+        <span><small>期間限定 12/13まで</small><b>振袖フォトプラン 49,800円<span style="display:inline;font-size:11px">（税別）</span></b><span>レンタル振袖で写真だけ残したい方へ（写真代別途）</span></span>
+      </a>
+      <a class="mini reveal" data-delay="3" href="#" data-dummy-link="卒業袴レンタル">
+        <img src="images/svc-graduation.jpg" alt="" style="object-position:50% 25%">
+        <span><small>ご予約受付中</small><b>卒業袴レンタル</b><span>小学校卒業・謝恩会の袴もご相談ください</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= はじめての方へ ================= -->
+<section class="section section--kinari" id="reasons" aria-labelledby="reasons-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">For first visit</span>
+      <h2 class="heading__ja" id="reasons-title">はじめての方も、安心してお任せください</h2>
+      <p class="heading__lead">写真館に行くのが初めてでも大丈夫。準備から写真選びまで、スタッフがひとつずつご案内します。</p>
+    </div>
+    <div class="reasons">
+      <div class="reason reveal" data-delay="1">
+        <div class="reason__img"><img src="images/furi-back.jpg" alt="髪飾りをつけた振袖の後ろ姿"></div>
+        <div>
+          <span class="reason__num">01</span>
+          <h3 class="reason__title">衣装・ヘアメイク・着付け、<br>ぜんぶスタジオで</h3>
+          <p>衣装はスタジオに充実。ヘアセット＆メイクはプロの美容師が、着付けは師範免許を持った着付師が担当します。当日は普段着でお越しください。</p>
+        </div>
+      </div>
+      <div class="reason reveal" data-delay="2">
+        <div class="reason__img"><img src="images/kids-boy.jpg" alt="タキシード姿で座る男の子"></div>
+        <div>
+          <span class="reason__num">02</span>
+          <h3 class="reason__title">自然な笑顔を<br>引き出す撮影</h3>
+          <p>経験豊かなプロのカメラマンが、お子さまの自然な表情を撮影します。マタニティから成人式、ウェディングまで、ご家族の節目をずっと残せます。</p>
+        </div>
+      </div>
+      <div class="reason reveal" data-delay="3">
+        <div class="reason__img"><img src="images/goods-album.jpg" alt="写真集とデザイン台紙"></div>
+        <div>
+          <span class="reason__num">03</span>
+          <h3 class="reason__title">写真選びは、<br>ご自宅でゆっくり</h3>
+          <p>撮影した写真の見本をLINEでお送りします。ご家族で相談しながら、気に入った一枚をゆっくり選べます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 撮影メニュー ================= -->
+<section class="section" id="menu" aria-labelledby="menu-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Menu</span>
+      <h2 class="heading__ja" id="menu-title">撮影メニュー</h2>
+      <p class="heading__lead">ご家族の大切な節目に。気になるプランがあれば、そのままLINEでお気軽にご相談ください。</p>
+    </div>
+    <div class="tabs reveal" data-filter-group="#plans" role="group" aria-label="撮影メニューの絞り込み">
+      <button class="tab" type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button class="tab" type="button" data-filter="baby" aria-pressed="false">赤ちゃん・ファミリー</button>
+      <button class="tab" type="button" data-filter="kids" aria-pressed="false">キッズ</button>
+      <button class="tab" type="button" data-filter="adult" aria-pressed="false">成人式・ウェディング</button>
+    </div>
+    <div class="plans" id="plans">
+      <article class="plan reveal" data-cat="baby" id="plan-omiyamairi">
+        <div class="plan__img"><img src="images/svc-omiyamairi.jpg" alt="お花の髪飾りをつけた赤ちゃん" style="object-position:40% 40%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Omiyamairi</span>
+          <h3 class="plan__title">お宮参り</h3>
+          <p class="plan__desc">新しい家族の誕生をお祝いして。赤ちゃんとご家族の記念写真を。</p>
+          <p class="plan__price">料金は <b>LINEでご案内</b> します</p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_omiyamairi">LINEで相談する</a>
+            <a class="plan__more" href="#" data-dummy-link="お宮参り" aria-label="お宮参りの詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="plan reveal" data-cat="kids" data-delay="1">
+        <div class="plan__img"><span class="plan__badge">キャンペーン中</span><img src="images/svc-shichigosan.jpg" alt="和装で帽子をかぶる男の子" style="object-position:45% 30%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Shichigosan</span>
+          <h3 class="plan__title">七五三</h3>
+          <p class="plan__desc">日本の伝統行事「七五三」。衣装・ヘアメイク・着付け・撮影がセットです。</p>
+          <p class="plan__price">基本撮影セット <strong>8,000</strong>円〜（税別）<br><span class="tbd">※価格は要確認</span></p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_shichigosan">LINEで相談する</a>
+            <a class="plan__more" href="#" data-dummy-link="七五三" aria-label="七五三の詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="plan reveal" data-cat="baby kids" data-delay="2">
+        <div class="plan__img"><img src="images/svc-anniversary.jpg" alt="ドレス姿の女の子" style="object-position:40% 40%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Anniversary</span>
+          <h3 class="plan__title">アニバーサリー</h3>
+          <p class="plan__desc">マタニティ・誕生・初節句・二分の一成人式など、さまざまな記念日に。</p>
+          <p class="plan__price">料金は <b>LINEでご案内</b> します</p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_anniversary">LINEで相談する</a>
+            <a class="plan__more" href="#" data-dummy-link="アニバーサリー" aria-label="アニバーサリーの詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="plan reveal" data-cat="kids">
+        <div class="plan__img"><img src="images/svc-graduation.jpg" alt="制服姿で立つ女の子" style="object-position:50% 25%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Graduation</span>
+          <h3 class="plan__title">卒業・入学／卒業袴レンタル</h3>
+          <p class="plan__desc">卒業・入学の記念撮影から、小学校卒業・謝恩会の袴レンタルまで。</p>
+          <p class="plan__price">料金は <b>LINEでご案内</b> します</p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_graduation">LINEで相談する</a>
+            <a class="plan__more" href="#" data-dummy-link="卒業袴レンタル" aria-label="卒業・入学の詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="plan reveal" data-cat="adult" data-delay="1">
+        <div class="plan__img"><span class="plan__badge">振袖展 開催</span><img src="images/furi-studio.jpg" alt="スタジオで撮影した振袖姿" style="object-position:50% 25%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Coming of age</span>
+          <h3 class="plan__title">成人式・振袖レンタル</h3>
+          <p class="plan__desc">支度まで全部セット。式当日のヘアセット・着付けも無料（ご成約特典）。</p>
+          <p class="plan__price">トータルパック <strong>79,800</strong>円〜（税別）</p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_furisode">LINEで相談する</a>
+            <a class="plan__more" href="furisode.html" aria-label="成人式・振袖レンタルの詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="plan reveal" data-cat="adult" data-delay="2">
+        <div class="plan__img"><img src="images/hero-wedding.jpg" alt="白いスタジオでのウェディングフォト" style="object-position:55% 50%"></div>
+        <div class="plan__body">
+          <span class="plan__en">Wedding</span>
+          <h3 class="plan__title">ウェディング</h3>
+          <p class="plan__desc">写真だけの結婚式。時間を気にせず、ゆとりを持って撮影していただけます。</p>
+          <p class="plan__price">データコース 1着40カット <strong>59,800</strong>円〜（税別）<br><small>※支度・撮影料金は別途</small></p>
+          <div class="plan__actions">
+            <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_plan_wedding">LINEで相談する</a>
+            <a class="plan__more" href="#" data-dummy-link="ウェディング" aria-label="ウェディングの詳細を見る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="cta reveal" style="margin-top:48px">
+      <span class="cta__fukidashi">どのプランがいいか迷ったら</span>
+      <p class="cta__catch">「こんな写真を撮りたい」をLINEで送るだけ。</p>
+      <p class="cta__note">撮影内容・ご予算・ご希望日をお聞きして、ぴったりのプランをご提案します。</p>
+      <div class="cta__btns">
+        <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEでプランを相談</a>
+        <a class="btn btn--tel" href="#" data-cta="tel" data-event="tel_click_menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で相談</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ギャラリー ================= -->
+<section class="section section--paper" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Gallery</span>
+      <h2 class="heading__ja" id="gallery-title">撮影ギャラリー</h2>
+      <p class="heading__lead">写真をタップすると大きく表示されます。</p>
+    </div>
+    <div class="tabs reveal" data-filter-group="#gallery-grid" role="group" aria-label="ギャラリーの絞り込み">
+      <button class="tab" type="button" data-filter="all" aria-pressed="true">すべて</button>
+      <button class="tab" type="button" data-filter="baby" aria-pressed="false">ベビー</button>
+      <button class="tab" type="button" data-filter="kids" aria-pressed="false">キッズ・七五三</button>
+      <button class="tab" type="button" data-filter="furisode" aria-pressed="false">成人式</button>
+      <button class="tab" type="button" data-filter="wedding" aria-pressed="false">ウェディング</button>
+    </div>
+    <div class="gallery" id="gallery-grid">
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-studio.jpg" alt="成人式｜スタジオでの振袖姿" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="baby" data-lightbox="g"><img src="images/baby-lie.jpg" alt="ベビー｜HAPPYの文字と赤ちゃん" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="kids" data-lightbox="g"><img src="images/kids-dress.jpg" alt="キッズ｜ドレス姿の姉妹" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-tatami.jpg" alt="成人式｜和室での振袖の後ろ姿" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="wedding" data-lightbox="g"><img src="images/hero-wedding.jpg" alt="ウェディング｜白いスタジオで" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="kids" data-lightbox="g"><img src="images/svc-shichigosan.jpg" alt="七五三｜帽子をかぶった男の子" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-profile.jpg" alt="成人式｜髪飾りと振袖の横顔" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="baby" data-lightbox="g"><img src="images/baby-sister.jpg" alt="ベビー｜お姉ちゃんと赤ちゃん" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="kids" data-lightbox="g"><img src="images/hero-kids.jpg" alt="キッズ｜寝転んで笑うきょうだい" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-stairs.jpg" alt="成人式｜階段に座る振袖姿" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="baby" data-lightbox="g"><img src="images/baby-sit.jpg" alt="ベビー｜白いドレスの赤ちゃん" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="kids" data-lightbox="g"><img src="images/kids-boy.jpg" alt="キッズ｜タキシード姿の男の子" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-garden.jpg" alt="成人式｜庭園での振袖姿" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="kids" data-lightbox="g"><img src="images/svc-graduation.jpg" alt="卒業・入学｜制服姿の女の子" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="furisode" data-lightbox="g"><img src="images/furi-two.jpg" alt="成人式｜ふたりの振袖の後ろ姿" loading="lazy"></button>
+      <button class="gallery__item reveal" type="button" data-cat="baby" data-lightbox="g"><img src="images/svc-omiyamairi.jpg" alt="ベビー｜お花の髪飾りの赤ちゃん" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ご予約から撮影までの流れ ================= -->
+<section class="section" id="flow" aria-labelledby="flow-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Flow</span>
+      <h2 class="heading__ja" id="flow-title">ご予約から写真選びまで</h2>
+      <p class="heading__lead">はじめての方でも迷わないよう、撮影までの流れをまとめました。</p>
+    </div>
+    <ol class="flow">
+      <li class="flow__item reveal">
+        <div class="flow__icon"><small>STEP</small><b>1</b></div>
+        <div><h3 class="flow__title">ご予約</h3><p>LINEまたはお電話で、ご希望の撮影日をお知らせください。</p><span class="flow__tag">LINEは24時間受付</span></div>
+      </li>
+      <li class="flow__item reveal" data-delay="1">
+        <div class="flow__icon"><small>STEP</small><b>2</b></div>
+        <div><h3 class="flow__title">衣装合わせ</h3><p>スタジオの衣装から、お好みの一着を一緒に選びます。</p></div>
+      </li>
+      <li class="flow__item reveal" data-delay="2">
+        <div class="flow__icon"><small>STEP</small><b>3</b></div>
+        <div><h3 class="flow__title">着付け・ヘアメイク</h3><p>当日は普段着でお越しください。プロの美容師と着付師が仕上げます。</p></div>
+      </li>
+      <li class="flow__item reveal" data-delay="3">
+        <div class="flow__icon"><small>STEP</small><b>4</b></div>
+        <div><h3 class="flow__title">撮影</h3><p>経験豊かなプロのカメラマンが、自然な表情を撮影します。</p></div>
+      </li>
+      <li class="flow__item reveal" data-delay="4">
+        <div class="flow__icon"><small>STEP</small><b>5</b></div>
+        <div><h3 class="flow__title">写真選び</h3><p>撮影した写真の見本をLINEでお送りします。ご自宅でゆっくりお選びください。</p><span class="flow__tag">見本はLINEでお届け</span></div>
+      </li>
+    </ol>
+    <div class="cta reveal">
+      <span class="cta__fukidashi">まずは空き状況の確認から</span>
+      <p class="cta__catch">ご希望の日にちを、LINEで送るだけ。</p>
+      <p class="cta__note">日にちが決まっていなくても大丈夫。まずはお気軽にご相談ください。</p>
+      <div class="cta__btns">
+        <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_flow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで空き状況を確認</a>
+        <a class="btn btn--tel" href="#" data-cta="tel" data-event="tel_click_flow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約する</a>
+      </div>
+      <p class="cta__hours">お電話受付：月〜土 9:00–18:00／日・祝 9:00–17:00（水曜定休）</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= スタジオ紹介 ================= -->
+<section class="section section--kinari" id="studio" aria-labelledby="studio-title">
+  <div class="container studio">
+    <div class="studio__imgs reveal">
+      <img src="images/studio-inside.jpg" alt="白を基調にした明るいスタジオ内観">
+      <img src="images/studio-outside.jpg" alt="むらかみ写真スタジオの外観">
+    </div>
+    <div class="reveal" data-delay="1">
+      <div class="heading heading--left" style="margin-bottom:20px">
+        <span class="heading__en">Studio</span>
+        <h2 class="heading__ja" id="studio-title">子どもから大人まで、<br>トータルで撮影できる写真館</h2>
+      </div>
+      <p style="margin:0;color:var(--ink-soft)">マタニティ、お宮参り、七五三、成人式、ウェディングフォトなど、笑顔いっぱいで撮影しております。衣装も充実しており、ヘアセット＆メイクはプロの美容師が担当。師範免許を持った着付師も常駐しております。</p>
+      <ul class="checks">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>白を基調にした明るいスタジオ</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>衣装・ヘアメイク・着付けまで当店で完結</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>成人式は西脇市・加東市での当日支度にも対応</li>
+      </ul>
+      <a class="btn btn--ghost" href="#" data-dummy-link="スタジオについて">スタジオについて詳しく <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= お客様の声 ================= -->
+<section class="section" id="voice" aria-labelledby="voice-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Voice</span>
+      <h2 class="heading__ja" id="voice-title">お客様の声</h2>
+    </div>
+    <div class="voices">
+      <blockquote class="voice reveal" data-delay="1">
+        <p>衣装屋を駆け回っても予算が合わず困っていたところに案内を見ました。安いので心配しましたが、衣装屋と変わらない正絹の素敵な着物ばかり。ヘアセット・メイクも満足です。</p>
+        <footer>成人式・振袖レンタルのお客様</footer>
+      </blockquote>
+      <blockquote class="voice reveal" data-delay="2">
+        <p>撮ってもらった写真が綺麗で、さすがプロだと思いました。いろんなポーズで撮ってもらい、娘が別人のようでした。</p>
+        <footer>成人式・振袖レンタルのお客様</footer>
+      </blockquote>
+      <blockquote class="voice reveal" data-delay="3">
+        <p>展示会の案内はたくさん来ていましたが、子どもの頃からいつも撮ってもらっていたのでお願いしました。素敵な振袖が多く、イメージ通りの振袖に決められました。</p>
+        <footer>成人式・振袖レンタルのお客様</footer>
+      </blockquote>
+    </div>
+    <p class="voices__note">※現行の成人式キャンペーンページ掲載のお声を要約して掲載。七五三・お宮参りなどのお声は今後追加予定です。</p>
+    <div class="cta reveal" style="margin-top:40px">
+      <p class="cta__catch">「私たちも撮ってほしい」と思ったら</p>
+      <p class="cta__note">ご相談だけでも大歓迎です。お気軽にどうぞ。</p>
+      <div class="cta__btns">
+        <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_voice"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで気軽に相談</a>
+        <a class="btn btn--tel" href="#" data-cta="tel" data-event="tel_click_voice"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話で予約する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= よくある質問 ================= -->
+<section class="section section--paper" id="faq" aria-labelledby="faq-title">
+  <div class="narrow">
+    <div class="heading reveal">
+      <span class="heading__en">Q&amp;A</span>
+      <h2 class="heading__ja" id="faq-title">よくあるご質問</h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればいいですか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-1"><div><p>LINEまたはお電話でご予約いただけます。LINEは24時間受付（返信は営業時間内）です。お電話は月〜土 9:00–18:00、日・祝 9:00–17:00（水曜定休）に承ります。</p></div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2">当日はどんな服装で行けばいいですか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-2"><div><p>普段着でお越しください。衣装・ヘアメイク・着付けはスタジオでご用意します。</p></div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3">撮った写真はどうやって選びますか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-3"><div><p>撮影した写真の見本をLINEでお送りします。ご自宅でご家族と相談しながら、ゆっくりお選びいただけます。</p></div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4">母の振袖（ママ振り）でも撮影できますか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-4"><div><p>はい。お母さまのお振袖をお持ちの方向けに、ママ振袖フォトプランや成人式当日のご支度パックをご用意しています。</p></div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5">振袖展示会の日以外でも、振袖を見られますか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-5"><div><p>はい。展示会以外の日でも、ご予約いただければ対応いたします。</p></div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6">定休日はいつですか？<span class="faq__icon" aria-hidden="true"></span></button>
+        <div class="faq__a" id="faq-6"><div><p>毎週水曜日が定休日です。</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= アクセス ================= -->
+<section class="section" id="access" aria-labelledby="access-title">
+  <div class="container">
+    <div class="heading reveal">
+      <span class="heading__en">Access</span>
+      <h2 class="heading__ja" id="access-title">店舗情報・アクセス</h2>
+    </div>
+    <div class="access">
+      <div class="map reveal">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <span>地図（公開時はGoogleマップを埋め込み）</span>
+        <a class="btn btn--ghost" href="#" data-dummy-link="Googleマップ" style="min-height:44px">Googleマップで見る</a>
+      </div>
+      <div class="reveal" data-delay="1">
+        <dl class="info">
+          <dt>店舗名</dt><dd>むらかみ写真スタジオ</dd>
+          <dt>住所</dt><dd>〒677-0022<br>兵庫県西脇市寺内130-4</dd>
+          <dt>営業時間</dt><dd>月〜土 9:00–18:00<br>日・祝 9:00–17:00</dd>
+          <dt>定休日</dt><dd>水曜日</dd>
+          <dt>電話</dt><dd>0795-23-7388</dd>
+          <dt>駐車場</dt><dd><span class="tbd">台数など要確認</span></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 最終CTA ================= -->
+<section class="section final" id="reserve" aria-labelledby="final-title">
+  <div class="final__bg" aria-hidden="true"><img src="images/studio-inside.jpg" alt=""></div>
+  <div class="container final__inner">
+    <div class="heading reveal">
+      <span class="heading__en">Reservation</span>
+      <h2 class="heading__ja" id="final-title">ご家族の“晴れの日”を、<br>私たちに撮らせてください。</h2>
+    </div>
+    <p class="final__lead reveal">ご予約・ご相談はLINEがかんたんです。<br>撮りたい写真のイメージを送っていただくだけでもOK。</p>
+    <div class="final__btns reveal">
+      <a class="btn btn--line btn--lg" href="#" data-cta="line" data-event="line_click_final"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg><span class="btn__stack">LINEで空き状況を確認<span class="btn__sub">24時間受付（返信は営業時間内）</span></span></a>
+      <a class="btn btn--tel btn--lg" href="#" data-cta="tel" data-event="tel_click_final"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="btn__stack">0795-23-7388<span class="btn__sub">お電話でのご予約・ご相談</span></span></a>
+    </div>
+    <p class="final__hours">月〜土 9:00–18:00／日・祝 9:00–17:00（水曜定休）</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= フッター ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <span class="footer__logo"><img src="images/logo.png" alt="Photo Studio Murakami"></span>
+        <p style="margin:0">むらかみ写真スタジオ<br>〒677-0022 兵庫県西脇市寺内130-4<br>TEL 0795-23-7388<br>月〜土 9:00–18:00／日・祝 9:00–17:00（水曜定休）</p>
+        <div class="footer__sns">
+          <a href="#" data-dummy-link="Instagram" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="#" data-dummy-link="Facebook" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>撮影メニュー</h3>
+        <ul>
+          <li><a href="#menu">お宮参り</a></li>
+          <li><a href="#menu">七五三</a></li>
+          <li><a href="#menu">アニバーサリー</a></li>
+          <li><a href="#menu">卒業・入学／卒業袴</a></li>
+          <li><a href="furisode.html">成人式・振袖レンタル</a></li>
+          <li><a href="#menu">ウェディング</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>ご案内</h3>
+        <ul>
+          <li><a href="#campaign">イベント・キャンペーン</a></li>
+          <li><a href="#gallery">ギャラリー</a></li>
+          <li><a href="#flow">ご予約の流れ</a></li>
+          <li><a href="#studio">スタジオ紹介</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="#access">アクセス</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__copy">Copyright © Photo Studio Murakami.　※本ページはデザイン確認用のプロトタイプです。</p>
+  </div>
+</footer>
+
+<!-- スマホ：画面下部固定の予約ボタン -->
+<div class="fixed-cta" aria-label="予約ボタン">
+  <p class="fixed-cta__note">LINEは24時間受付・写真を送って相談OK</p>
+  <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_fixed"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg>LINEで予約</a>
+  <a class="btn btn--enji" href="#" data-cta="tel" data-event="tel_click_fixed"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>電話する</a>
+</div>
+
+<!-- PC：右下の追従ボタン -->
+<div class="float-line">
+  <a class="btn btn--line" href="#" data-cta="line" data-event="line_click_float"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3.5C6.8 3.5 3 6.9 3 10.9c0 3.1 2.4 5.8 6 6.6l-.4 2.9 3.6-2.6c4.7-.3 8.8-3.3 8.8-6.9 0-4-3.8-7.4-9-7.4z"/></svg><span class="btn__stack">LINEで予約・相談<span class="btn__sub">24時間受付</span></span></a>
+  <button class="to-top" type="button" aria-label="ページの先頭へ戻る"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+</div>
+
+<!-- ライトボックス -->
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="写真の拡大表示">
+  <img src="" alt="">
+  <button class="lightbox__close" type="button" aria-label="閉じる"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="前の写真"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="次の写真"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <p class="lightbox__cap"></p>
+</div>
+
+<!-- 確認用ダミーのモーダル -->
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal__box">
+    <button class="modal__close" type="button" aria-label="閉じる">✕</button>
+    <div class="modal__icon"></div>
+    <h2 class="modal__title" id="modal-title"></h2>
+    <p class="modal__big"></p>
+    <p class="modal__text"></p>
+    <p class="modal__demo"></p>
+    <button class="btn btn--ghost btn--block" type="button" data-modal-close>閉じる</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
